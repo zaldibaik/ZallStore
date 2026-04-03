@@ -1,0 +1,24 @@
+/* Header gradient */
+.bg-gradient {
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+/* Card hover effect */
+.address-card {
+    transition: 0.3s;
+}
+
+.address-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Input lebih halus */
+.form-control {
+    border-radius: 10px;
+}
+
+/* Button style */
+.btn {
+    border-radius: 8px;
+}
